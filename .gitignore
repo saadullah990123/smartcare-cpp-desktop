@@ -1,0 +1,31 @@
+# Build output
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# Qt Creator
+*.pro.user
+*.qbs.user
+*.autosave
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+
+# Local database and secrets
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+*.local.ini
+
+# IDE
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
